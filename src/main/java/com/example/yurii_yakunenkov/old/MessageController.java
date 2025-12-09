@@ -1,4 +1,4 @@
-package com.example.yurii_yakunenkov;
+package com.example.yurii_yakunenkov.old;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;

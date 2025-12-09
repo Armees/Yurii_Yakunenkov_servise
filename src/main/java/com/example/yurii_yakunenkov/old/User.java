@@ -1,4 +1,4 @@
-package com.example.yurii_yakunenkov;
+package com.example.yurii_yakunenkov.old;
 
 public class User {
     private String name;

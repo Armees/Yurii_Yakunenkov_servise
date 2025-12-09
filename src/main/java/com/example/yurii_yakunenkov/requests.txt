@@ -1,0 +1,14 @@
+curl -X POST http://localhost:8080/posts -H "Content-Type:application/json" -d '{"title":"Lego","price":5000,"author":"Ivan","message":"ycsybvdsv"}'
+curl -X PUT http://localhost:8080/posts/1 -H "Content-Type:application/json" -d '{"title":"Lego","price":7000,"author":"Ivan","message":"ycsdnibinybvdsv"}'
+curl http://localhost:8080/posts
+curl http://localhost:8080/posts/0
+curl -X DELETE http://localhost:8080/posts/0
+curl -X DELETE http://localhost:8080/posts/1
+curl -X DELETE http://localhost:8080/posts
+curl http://localhost:8080/posts/count
+curl http://localhost:8080/posts/author/Ivan
+curl http://localhost:8080/posts/latest
+curl http://localhost:8080/posts/cheapest
+curl http://localhost:8080/posts/expensive
+curl http://localhost:8080/posts/today
+curl http://localhost:8080/posts/search/LEGO
